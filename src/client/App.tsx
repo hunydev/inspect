@@ -187,6 +187,10 @@ export function App() {
     const initialTarget = params.get("url") || params.get("q");
     if (initialTarget) {
       void executeInspect(initialTarget);
+    } else {
+      window.requestAnimationFrame(() => {
+        inputRef.current?.focus();
+      });
     }
   }, [executeInspect]);
 
@@ -281,6 +285,9 @@ export function App() {
                 setError(null);
                 setInputUrl("");
                 window.history.replaceState({}, "", "/");
+                window.requestAnimationFrame(() => {
+                  inputRef.current?.focus();
+                });
               }
             }}
             className="flex items-center gap-2.5"
@@ -343,6 +350,11 @@ export function App() {
               <input
                 ref={inputRef}
                 type="text"
+                inputMode="url"
+                autoFocus
+                autoCapitalize="off"
+                autoCorrect="off"
+                spellCheck={false}
                 value={inputUrl}
                 onChange={(e) => setInputUrl(e.target.value)}
                 placeholder="조사할 URL 또는 도메인 입력 (예: https://huny.dev, 의심 문자 링크, 단축 URL...)"

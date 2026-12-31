@@ -1,0 +1,17 @@
+{
+  "name": "inspect.huny.dev — URL Deep Forensic Inspector",
+  "short_name": "Inspect",
+  "description": "URL 심층 해부 및 Open Graph, Meta, 모바일·태블릿 최적화, 기술 스택, 도메인(RDAP), DNS, 피싱 위험도 통합 리포트",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fff7e8",
+  "theme_color": "#38b4b2",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

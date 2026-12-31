@@ -1,0 +1,7 @@
+# inspect.huny.dev
+
+> Cloudflare Workers Edge-powered Deep URL Forensic, Tech Stack, Domain/RDAP, DNS & Phishing Intelligence Inspector by HunyDev.
+
+## Public API
+- `GET https://inspect.huny.dev/api/inspect?url=<target_url>`: Returns a comprehensive JSON report containing redirect chains, HTTP & security headers, Open Graph / Twitter Cards, full HTML meta & structured data, tech stack fingerprints, DNS records (A, AAAA, CNAME, NS, MX, TXT, DMARC, CAA, HTTPS, SOA, PTR), RDAP domain registration data, GeoIP/ASN infrastructure attribution, TLS Certificate Transparency records, and phishing/threat risk analysis.
+- `GET https://inspect.huny.dev/health`: Health check endpoint.

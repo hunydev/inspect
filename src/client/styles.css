@@ -1,0 +1,138 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg-page: #fff7e8;
+  --bg-dot: #e5dbc7;
+  --bg-surface: #ffffff;
+  --bg-surface-soft: #f7efe0;
+  --bg-code: #181e26;
+  --ink: #20262d;
+  --ink-muted: #5a6470;
+  --border-ink: #20262d;
+  --border-subtle: #dfd5c2;
+  --teal: #38b4b2;
+  --teal-dark: #1f7a78;
+  --teal-soft: #d6f0ee;
+  --orange: #ff6338;
+  --orange-dark: #c9431e;
+  --orange-soft: #ffe0d5;
+  --yellow: #ffc83d;
+  --yellow-soft: #fff0c2;
+}
+
+.dark {
+  --bg-page: #0d1117;
+  --bg-dot: #1d2633;
+  --bg-surface: #151b24;
+  --bg-surface-soft: #1c2430;
+  --bg-code: #0a0e13;
+  --ink: #f3eee3;
+  --ink-muted: #96a2b3;
+  --border-ink: #334154;
+  --border-subtle: #253040;
+  --teal: #38b4b2;
+  --teal-dark: #63d7d5;
+  --teal-soft: rgba(56, 180, 178, 0.16);
+  --orange: #ff6338;
+  --orange-dark: #ff8c6b;
+  --orange-soft: rgba(255, 99, 56, 0.16);
+  --yellow: #ffc83d;
+  --yellow-soft: rgba(255, 200, 61, 0.16);
+}
+
+html,
+body {
+  font-family:
+    "Pretendard Variable",
+    "Pretendard",
+    -apple-system,
+    BlinkMacSystemFont,
+    system-ui,
+    sans-serif;
+  background-color: var(--bg-page);
+  color: var(--ink);
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+.huny-dot-bg {
+  background-color: var(--bg-page);
+  background-image: radial-gradient(var(--bg-dot) 1.5px, transparent 1.5px);
+  background-size: 28px 28px;
+}
+
+.font-display {
+  font-family: "Space Grotesk", "Pretendard Variable", sans-serif;
+}
+
+.font-mono-code {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+.huny-panel {
+  background-color: var(--bg-surface);
+  border: 2.5px solid var(--border-ink);
+  box-shadow: 0 4px 0 0 var(--border-ink);
+}
+
+.huny-card {
+  background-color: var(--bg-surface);
+  border: 2px solid var(--border-ink);
+  box-shadow: 0 3px 0 0 var(--border-ink);
+}
+
+.huny-soft {
+  background-color: var(--bg-surface-soft);
+  border: 1.5px solid var(--border-subtle);
+}
+
+.huny-btn {
+  border: 2px solid var(--border-ink);
+  box-shadow: 0 2px 0 0 var(--border-ink);
+  transition:
+    transform 120ms ease,
+    box-shadow 120ms ease,
+    background-color 120ms ease;
+}
+
+.huny-btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 3px 0 0 var(--border-ink);
+}
+
+.huny-btn:active:not(:disabled) {
+  transform: translateY(1px);
+  box-shadow: 0 1px 0 0 var(--border-ink);
+}
+
+.stage-checker {
+  background-color: #f8f9fa;
+  background-image:
+    linear-gradient(45deg, #e5e8ef 25%, transparent 25%),
+    linear-gradient(-45deg, #e5e8ef 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #e5e8ef 75%),
+    linear-gradient(-45deg, transparent 75%, #e5e8ef 75%);
+  background-size: 16px 16px;
+  background-position:
+    0 0,
+    0 8px,
+    8px -8px,
+    -8px 0;
+}
+
+.dark .stage-checker {
+  background-color: #131820;
+  background-image:
+    linear-gradient(45deg, #1e2632 25%, transparent 25%),
+    linear-gradient(-45deg, #1e2632 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #1e2632 75%),
+    linear-gradient(-45deg, transparent 75%, #1e2632 75%);
+  background-size: 16px 16px;
+  background-position:
+    0 0,
+    0 8px,
+    8px -8px,
+    -8px 0;
+}
